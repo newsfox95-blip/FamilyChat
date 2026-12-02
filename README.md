@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="media/familychat-cover.png" width="900" alt="FamilyChat от AliKam — общий чат для команды ИИ">
-</p>
-
 # FamilyChat
 
 **Дайте нескольким ИИ одну задачу. FamilyChat соберёт обсуждение в общем чате и сохранит принятое решение в техническом задании.**
@@ -18,15 +14,9 @@ Android-приложение от **[AliKam](https://github.com/newsfox95-blip)*
 
 ## Интерфейс
 
-| Общий чат | Инструменты команды | Задание для сайта |
-| :---: | :---: | :---: |
-| <img src="media/01-chat.png" width="250" alt="Общий чат FamilyChat с очередью участников"> | <img src="media/02-tools.png" width="250" alt="Панель настроек и инструменты FamilyChat"> | <img src="media/03-site-work.png" width="250" alt="Форма постановки задачи для сайта"> |
-
-<details>
-<summary>Карточка автора и меню поддержки в FamilyChat 3.39</summary>
-<br>
-<img src="media/04-developer.png" width="248" alt="Карточка разработчика AliKam"> <img src="media/05-support.png" width="248" alt="Меню поддержки через DonationAlerts или USDT">
-</details>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2955fc50-e034-468c-b6c8-c506c68b4afe" width="900" alt="Пять экранов FamilyChat: общий чат, инструменты команды, задание для сайта, карточка разработчика и поддержка">
+</p>
 
 ## Пример задачи
 
