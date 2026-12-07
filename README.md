@@ -1,5 +1,9 @@
 # FamilyChat
 
+**[Скачать FamilyChat 3.41 для Android (APK)](https://github.com/newsfox95-blip/FamilyChat/releases/download/v3.41/FamilyChat_3.21_Preview.apk)** · [Описание версии](https://github.com/newsfox95-blip/FamilyChat/releases/tag/v3.41)
+
+Android 8.0 и новее. Предварительная версия. Имя файла `FamilyChat_3.21_Preview.apk` сохранено; версия внутри — **3.41**.
+
 **Дайте нескольким ИИ одну задачу. FamilyChat соберёт обсуждение в общем чате и сохранит принятое решение в техническом задании.**
 
 Android-приложение от **[AliKam](https://github.com/newsfox95-blip)** для исследования сайтов, работы над промптами и согласования проектных решений.
